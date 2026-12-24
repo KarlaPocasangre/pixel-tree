@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+*.mp4
+screenshot_*.png
+.claude/
